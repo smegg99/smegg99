@@ -64,7 +64,7 @@ My 3018 Pro CNC, rebuilt in steel and aluminium.
 <h3><a href="https://github.com/smegg99/Smegglect">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/smegglect.svg" />
-    <img src="./assets/logos/light/smegglect.svg" alt="Smegglect" width="210" />
+    <img src="./assets/logos/light/smegglect.svg" alt="Smegglect" width="180" />
   </picture>
 </a></h3>
 
