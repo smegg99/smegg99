@@ -61,6 +61,23 @@ My 3018 Pro CNC, rebuilt in steel and aluminium.
 
 ## Software
 
+<h3><a href="https://github.com/smegg99/Smegglect">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/smegglect.svg" />
+    <img src="./assets/logos/light/smegglect.svg" alt="Smegglect" width="210" />
+  </picture>
+</a></h3>
+
+I built this to point at UI problems in my running apps and hand them to Claude Code. Pick an element or a region, describe what is wrong, and send it with the component and source context.
+
+<a href="https://lect.smegg.me"><img src="./assets/demos/smegglect.webp" alt="Reporting UI problems with Smegglect and handing them to Claude Code" width="860" /></a>
+
+<sub>TypeScript / Vue / Vite / Nuxt / Wails</sub>
+
+[Source](https://github.com/smegg99/Smegglect) / [Website](https://lect.smegg.me)
+
+<br />
+
 <h3><a href="https://github.com/smegg99/SmeggTuner">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/smeggtuner.svg" />
