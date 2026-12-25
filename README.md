@@ -78,6 +78,23 @@ I built this to point at UI problems in my running apps and hand them to Claude 
 
 <br />
 
+<h3><a href="https://github.com/smegg99/M3owsic">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/m3owsic.svg" />
+    <img src="./assets/logos/light/m3owsic.svg" alt="M3owsic" width="150" />
+  </picture>
+</a></h3>
+
+Keeps my YouTube Music playlists as normal files. It skips songs I already have, and Claude sorts the rest by genre and picks songs for a mix.
+
+<a href="https://github.com/smegg99/M3owsic"><img src="./assets/demos/m3owsic.webp" alt="Adding two playlists, sorting the songs by genre and playing a mix with M3owsic" width="860" /></a>
+
+<sub>Go / Bubble Tea / SQLite / Claude API</sub>
+
+[Source](https://github.com/smegg99/M3owsic) / [Download](https://github.com/smegg99/M3owsic/releases/latest)
+
+<br />
+
 <h3><a href="https://github.com/smegg99/SmeggTuner">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/smeggtuner.svg" />
