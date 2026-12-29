@@ -106,14 +106,14 @@ A free accordion tuner. Measures reeds and the beats between them, from a microp
 
 <br />
 
-<h3><a href="https://github.com/smegg99/Goptivum">
+<h3><a href="https://github.com/smegg99/Ordolect-Server">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/goptivum.svg" />
-    <img src="./assets/logos/light/goptivum.svg" alt="Goptivum" width="210" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/ordolect.svg" />
+    <img src="./assets/logos/light/ordolect.svg" alt="Ordolect" width="210" />
   </picture>
 </a></h3>
 
-I started Goptivum to replace Optivum at my school. It runs the bells at ZSEM; I'm still building my own timetable solver.
+I started Ordolect to replace Optivum at my school. It runs the bells at ZSEM; I'm still building my own timetable solver.
 
 <br />
 
